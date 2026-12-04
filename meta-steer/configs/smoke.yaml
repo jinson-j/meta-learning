@@ -1,0 +1,17 @@
+# Tiny end-to-end CPU smoke configuration: proves every stage runs; the numbers it produces mean NOTHING scientifically.
+paths: {run_dir: runs/smoke, cache_dir: cache, exp_log: runs/smoke/exp_log_smoke.md}
+runtime: {device: cpu, seed: 0, torch_threads: 1}
+env: {n_workers: 2, n_slots: 8, n_eval_instances: 4}
+splits:
+  override_B: [reach-v3, push-v3, door-open-v3]
+  override_U: [drawer-close-v3, window-open-v3]
+  override_Q: [button-press-v3, sweep-v3]
+policy: {base_hidden: 64, base_depth: 2, proxy_hidden: 64, proxy_depth: 2}
+demos: {n_per_family: 6, attempt_cap: 20, val_eps_per_family: 1}
+base: {steps: 200, batch: 128, ckpt_every: 100}
+proxy: {steps: 200, batch: 128, log_every: 100}
+phi: {pretrain_steps: 100, pretrain_batch: 256, buffer_groups: 256}
+gate: {n_probe: 1, n_cand: 3, n_gate_eval: 1, buffer_size: 64}
+inner: {G: 4, M: 1, rounds: 2}
+meta: {iterations: 3, n_inner: 3, fams_per_iter: 2, phi_steps: 5, gate_steps: 5, eval_every: 3, n_test_rest: 1, n_test_reserve: 1, eval_rounds: 2, eval_checkpoints: [0, 2]}
+eval: {rounds: 2, checkpoints: [0, 2]}

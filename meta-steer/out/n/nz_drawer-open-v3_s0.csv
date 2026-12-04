@@ -1,0 +1,2 @@
+cond,family,seed,shaped,success_n0,moved_n0,lifted_n0,min_hand_obj_n0,success_n64,moved_n64,lifted_n64,min_hand_obj_n64,success_n128,moved_n128,lifted_n128,min_hand_obj_n128,success_n256,moved_n256,lifted_n256,min_hand_obj_n256,success_n512,moved_n512,lifted_n512,min_hand_obj_n512,w_norm,retrieved,secs
+nz,drawer-open-v3,0,False,0.0,1.0,0.0,0.006703443150036037,0.2,1.0,0.0,0.007931646611541509,0.35,1.0,0.0,0.00890246604103595,0.8,1.0,0.0,0.011060916725546122,1.0,1.0,0.0,0.014428582112304866,5.5,,102

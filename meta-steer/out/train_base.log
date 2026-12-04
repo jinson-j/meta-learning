@@ -1,0 +1,17 @@
+step 1000 train 0.3306 val 0.3544 12s
+step 2000 train 0.2625 val 0.2654 23s
+step 3000 train 0.2172 val 0.2220 34s
+step 4000 train 0.1903 val 0.1967 45s
+step 5000 train 0.1739 val 0.1803 56s
+step 6000 train 0.1625 val 0.1684 68s
+step 7000 train 0.1536 val 0.1592 80s
+step 8000 train 0.1460 val 0.1524 92s
+step 9000 train 0.1392 val 0.1467 103s
+step 10000 train 0.1337 val 0.1408 115s
+step 11000 train 0.1293 val 0.1361 126s
+step 12000 train 0.1256 val 0.1326 137s
+step 13000 train 0.1234 val 0.1301 148s
+step 14000 train 0.1215 val 0.1284 160s
+step 15000 train 0.1201 val 0.1274 171s
+step 16000 train 0.1194 val 0.1270 183s
+done

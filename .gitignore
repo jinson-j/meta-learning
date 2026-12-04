@@ -1,0 +1,7 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Original upload snapshot (duplicate of meta-steer/)
+meta-learning.zip

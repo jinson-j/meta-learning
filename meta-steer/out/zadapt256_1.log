@@ -1,0 +1,7 @@
+[1] 256 drawer-open-v3   shuffled base20 0.00 -> n64 0.00 n128 0.00 n256 0.00 n512 0.00 | |mu| 3.35 (188s)
+[1] 256 drawer-close-v3  shuffled base20 0.15 -> n64 0.10 n128 0.10 n256 0.20 n512 0.35 | |mu| 3.52 (177s)
+[1] 256 button-press-v3  shuffled base20 0.20 -> n64 0.20 n128 0.15 n256 0.10 n512 0.10 | |mu| 3.00 (176s)
+[1] 256 dial-turn-v3     shuffled base20 0.30 -> n64 0.40 n128 0.45 n256 0.30 n512 0.50 | |mu| 2.38 (176s)
+[1] 256 coffee-pull-v3   shuffled base20 0.00 -> n64 0.00 n128 0.00 n256 0.00 n512 0.00 | |mu| 3.24 (245s)
+[1] 256 sweep-v3         shuffled base20 0.00 -> n64 0.00 n128 0.00 n256 0.00 n512 0.00 | |mu| 2.20 (225s)
+[1] 256 sweep-into-v3    shuffled base20 0.00 -> n64 0.00 n128 0.00 n256 0.00 n512 0.00 | |mu| 2.37 (278s)

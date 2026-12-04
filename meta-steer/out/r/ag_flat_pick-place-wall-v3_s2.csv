@@ -1,0 +1,2 @@
+cond,family,seed,success_n0,moved_n0,lifted_n0,success_n64,moved_n64,lifted_n64,success_n128,moved_n128,lifted_n128,success_n256,moved_n256,lifted_n256,success_n512,moved_n512,lifted_n512,gamma_n64,gamma_n128,gamma_n256,gamma_n512,retrieved,secs
+ag_flat,pick-place-wall-v3,2,0.0,0.0,0.0,0.0,0.25,0.0,0.0,0.3,0.0,0.0,0.35,0.0,0.0,0.6,0.05,2.0,2.436,2.876,2.569,handle-pull-side-v3,217

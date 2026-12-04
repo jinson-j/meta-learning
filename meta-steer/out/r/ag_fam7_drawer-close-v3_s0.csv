@@ -1,0 +1,2 @@
+cond,family,seed,success_n0,moved_n0,lifted_n0,success_n64,moved_n64,lifted_n64,success_n128,moved_n128,lifted_n128,success_n256,moved_n256,lifted_n256,success_n512,moved_n512,lifted_n512,gamma_n64,gamma_n128,gamma_n256,gamma_n512,retrieved,secs
+ag_fam7,drawer-close-v3,0,0.15,0.75,0.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,2.0,2.409,3.055,5.339,plate-slide-v3,208

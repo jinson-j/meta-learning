@@ -1,0 +1,90 @@
+mean success over (family, seed) pairs; count = number of pairs
+                 s_n0  s_n64  s_n128  s_n256  s_n512  count
+cond                                                       
+es              0.093  0.145   0.250   0.355   0.402     21
+es_g2           0.093  0.257   0.371   0.452   0.476     21
+es_shuf         0.093  0.086   0.083   0.083   0.124     21
+es_sonly        0.200  0.317   0.450   0.700   0.767      3
+snes            0.093  0.157   0.248   0.367   0.395     21
+snes_fix        0.093  0.150   0.260   0.357   0.400     21
+warm            0.093  0.405   0.505   0.548   0.557     21
+warm_g2         0.093  0.607   0.681   0.714   0.748     21
+warm_g2_mix     0.093  0.607   0.686   0.738   0.762     21
+warm_g2_shuf    0.093  0.607   0.521   0.512   0.457     21
+warm_g2_sonly   0.093  0.538   0.652   0.712   0.738     21
+warm_g3         0.093  0.636   0.690   0.724   0.738     21
+warm_snes       0.093  0.405   0.505   0.555   0.550     21
+warm_snes_shuf  0.093  0.405   0.405   0.343   0.324     21
+warm_sonly      0.200  0.350   0.517   0.633   0.683      3 
+
+per family at n=512 (mean over seeds):
+cond               es  es_g2  es_shuf  es_sonly  snes  snes_fix  warm  warm_g2  warm_g2_mix  warm_g2_shuf  warm_g2_sonly  warm_g3  warm_snes  warm_snes_shuf  warm_sonly
+family                                                                                                                                                                  
+button-press-v3  0.20   0.60     0.10      0.77  0.22      0.23  0.07     1.00         1.00          0.78           0.77     1.00       0.08            0.17        0.68
+coffee-pull-v3   0.00   0.00     0.00       NaN  0.00      0.00  0.62     0.65         0.68          0.42           0.70     0.48       0.58            0.00         NaN
+dial-turn-v3     0.93   0.93     0.47       NaN  0.90      0.90  0.92     0.98         1.00          0.85           1.00     0.98       0.90            0.58         NaN
+drawer-close-v3  0.67   0.77     0.18       NaN  0.65      0.65  1.00     1.00         1.00          1.00           1.00     1.00       1.00            1.00         NaN
+drawer-open-v3   1.00   1.00     0.12       NaN  1.00      1.00  1.00     0.98         0.98          0.03           0.98     0.98       1.00            0.35         NaN
+sweep-into-v3    0.02   0.03     0.00       NaN  0.00      0.02  0.30     0.62         0.67          0.12           0.72     0.72       0.28            0.17         NaN
+sweep-v3         0.00   0.00     0.00       NaN  0.00      0.00  0.00     0.00         0.00          0.00           0.00     0.00       0.00            0.00         NaN 
+
+warm arms at n=64 (= retrieval only):
+cond             warm  warm_g2  warm_g2_mix  warm_g2_shuf  warm_g2_sonly  warm_g3  warm_snes  warm_snes_shuf  warm_sonly
+family                                                                                                                  
+button-press-v3  0.30     0.90         0.90          0.90           0.55     1.00       0.30            0.30        0.35
+coffee-pull-v3   0.08     0.38         0.38          0.38           0.38     0.30       0.08            0.08         NaN
+dial-turn-v3     0.63     0.87         0.87          0.87           0.92     1.00       0.63            0.63         NaN
+drawer-close-v3  1.00     1.00         1.00          1.00           1.00     1.00       1.00            1.00         NaN
+drawer-open-v3   0.45     0.85         0.85          0.85           0.67     0.95       0.45            0.45         NaN
+sweep-into-v3    0.37     0.25         0.25          0.25           0.25     0.20       0.37            0.37         NaN
+sweep-v3         0.00     0.00         0.00          0.00           0.00     0.00       0.00            0.00         NaN 
+
+es vs es_shuf (n=512) [reference]                +0.279  CI [+0.133, +0.431]  pairs 21  wins/ties/losses 11/8/2  -> MET (thr +0.15)
+H1 warm - es (n=512)                             +0.155  CI [+0.040, +0.271]  pairs 21  wins/ties/losses 10/9/2  -> MET (thr +0.10)
+H2a warm_snes - warm_snes_shuf (n=512)           +0.226  CI [+0.090, +0.369]  pairs 21  wins/ties/losses 13/6/2  -> MET (thr +0.10)
+H2b warm_snes n=512 - n=64 (retrieval only)      +0.145  CI [+0.026, +0.267]  pairs 21  wins/ties/losses 9/8/4  -> MET (thr +0.10)
+H3 snes - es (n=256)                             +0.012  CI [-0.007, +0.036]  pairs 21  wins/ties/losses 3/16/2  -> not met (thr +0.05)
+H3 snes - es (n=512)                             -0.007  CI [-0.019, +0.007]  pairs 21  wins/ties/losses 1/15/5  -> not met (thr +0.05)
+H4 es_g2 - es (n=512)                            +0.074  CI [+0.005, +0.169]  pairs 21  wins/ties/losses 5/15/1  -> MET (thr +0.05)
+     es_g2 - es at n=0 (both = base; sanity)     +0.000  CI [+0.000, +0.000]  pairs 21  wins/ties/losses 0/21/0  -> MET (thr +0.00)
+     retrieval only (64 eps) - es (512 eps)      +0.002  CI [-0.138, +0.143]  pairs 21  wins/ties/losses 9/5/7  -> MET (thr +0.00)
+
+G2:
+G2 warm_g2 - warm (n=512)                        +0.190  CI [+0.059, +0.345]  pairs 21  wins/ties/losses 8/11/2  -> MET (thr +0.05)
+   warm_g2 - warm (n=128)                        +0.176  CI [+0.074, +0.286]  pairs 21  wins/ties/losses 13/5/3  -> MET (thr +0.05)
+G2 snes_fix - es (n=256)                         +0.002  CI [-0.026, +0.036]  pairs 21  wins/ties/losses 3/14/4  -> not met (thr +0.05)
+G2 snes_fix - es (n=512)                         -0.002  CI [-0.033, +0.036]  pairs 21  wins/ties/losses 1/16/4  -> not met (thr +0.05)
+G2 warm_sonly - warm (n=512, button-press)       +0.617  CI [+0.450, +0.700]  pairs  3  wins/ties/losses 3/0/0  -> MET (thr +0.15)
+   es_sonly - es (n=512, button-press)           +0.567  CI [+0.200, +0.850]  pairs  3  wins/ties/losses 3/0/0  -> MET (thr +0.00)
+            family  seed                                                      sig
+0  button-press-v3     0  {"64": 0.593, "128": 0.624, "256": 0.611, "512": 0.522}
+0  button-press-v3     1  {"64": 0.526, "128": 0.474, "256": 0.509, "512": 0.556}
+0  button-press-v3     2  {"64": 0.644, "128": 0.664, "256": 0.617, "512": 0.468}
+0   coffee-pull-v3     0   {"64": 0.57, "128": 0.571, "256": 0.584, "512": 0.402}
+0   coffee-pull-v3     1    {"64": 0.61, "128": 0.55, "256": 0.635, "512": 0.383}
+0   coffee-pull-v3     2   {"64": 0.62, "128": 0.649, "256": 0.654, "512": 0.554}
+0     dial-turn-v3     0  {"64": 0.599, "128": 0.613, "256": 0.554, "512": 0.484}
+0     dial-turn-v3     1  {"64": 0.567, "128": 0.493, "256": 0.458, "512": 0.487}
+0     dial-turn-v3     2  {"64": 0.574, "128": 0.572, "256": 0.564, "512": 0.408}
+0  drawer-close-v3     0  {"64": 0.611, "128": 0.587, "256": 0.661, "512": 0.482}
+0  drawer-close-v3     1  {"64": 0.655, "128": 0.658, "256": 0.688, "512": 0.722}
+0  drawer-close-v3     2    {"64": 0.661, "128": 0.733, "256": 0.7, "512": 0.528}
+0   drawer-open-v3     0   {"64": 0.595, "128": 0.64, "256": 0.539, "512": 0.717}
+0   drawer-open-v3     1    {"64": 0.556, "128": 0.559, "256": 0.6, "512": 0.662}
+0   drawer-open-v3     2  {"64": 0.572, "128": 0.503, "256": 0.441, "512": 0.429}
+0    sweep-into-v3     0  {"64": 0.599, "128": 0.656, "256": 0.625, "512": 0.577}
+0    sweep-into-v3     1   {"64": 0.618, "128": 0.548, "256": 0.62, "512": 0.555}
+0    sweep-into-v3     2  {"64": 0.515, "128": 0.558, "256": 0.465, "512": 0.298}
+0         sweep-v3     0   {"64": 0.587, "128": 0.529, "256": 0.472, "512": 0.57}
+0         sweep-v3     1  {"64": 0.582, "128": 0.571, "256": 0.594, "512": 0.709}
+0         sweep-v3     2  {"64": 0.471, "128": 0.468, "256": 0.552, "512": 0.522}
+
+G3:
+G3 warm_g2_mix - warm_g2 (n=512)                 +0.014  CI [-0.005, +0.038]  pairs 21  wins/ties/losses 4/15/2  -> not met (thr +0.05)
+   warm_g2_sonly - warm_g2 (n=512)               -0.010  CI [-0.071, +0.048]  pairs 21  wins/ties/losses 5/13/3  -> not met (thr +0.05)
+   warm_g2_mix - warm_g2_sonly (n=512)           +0.024  CI [-0.021, +0.081]  pairs 21  wins/ties/losses 4/14/3  -> MET (thr +0.00)
+
+G4:
+G4 warm_g2 - warm_g2_shuf (n=512)                +0.290  CI [+0.155, +0.440]  pairs 21  wins/ties/losses 11/10/0  -> MET (thr +0.10)
+G4 warm_g3 - warm_g2 (n=512)                     -0.010  CI [-0.043, +0.021]  pairs 21  wins/ties/losses 5/11/5  -> not met (thr +0.05)
+   warm_g3 - warm_g2 (n=64, retrieval only)      +0.029  CI [-0.024, +0.079]  pairs 21  wins/ties/losses 11/6/4  -> MET (thr +0.00)

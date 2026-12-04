@@ -1,0 +1,4 @@
+[0] single variant a true     seed 0: final dist to P' n0 0.099 n32 0.111 n64 0.110 n128 0.112 (65s)
+[0] single variant b true     seed 0: final dist to P' n0 0.099 n32 0.095 n64 0.097 n128 0.095 (66s)
+[0] single variant a true     seed 1: final dist to P' n0 0.099 n32 0.102 n64 0.106 n128 0.115 (65s)
+[0] single variant b true     seed 1: final dist to P' n0 0.099 n32 0.100 n64 0.106 n128 0.107 (66s)

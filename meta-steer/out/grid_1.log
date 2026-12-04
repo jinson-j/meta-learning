@@ -1,0 +1,8 @@
+[1] cfg1 {'weighting': 'relu', 'buffer': False, 'steps': 150} seed 0: n16 true-base +0.010 shuf-base +0.000 (208s)
+[1] cfg3 {'weighting': 'relu', 'buffer': True, 'steps': 150} seed 0: n16 true-base +0.070 shuf-base +0.000 (221s)
+[1] cfg5 {'weighting': 'awr', 'buffer': False, 'steps': 150} seed 0: n16 true-base +0.050 shuf-base +0.070 (206s)
+[1] cfg7 {'weighting': 'awr', 'buffer': True, 'steps': 150} seed 0: n16 true-base +0.070 shuf-base +0.100 (214s)
+[1] cfg1 {'weighting': 'relu', 'buffer': False, 'steps': 150} seed 1: n16 true-base +0.050 shuf-base +0.020 (217s)
+[1] cfg3 {'weighting': 'relu', 'buffer': True, 'steps': 150} seed 1: n16 true-base +0.100 shuf-base -0.010 (214s)
+[1] cfg5 {'weighting': 'awr', 'buffer': False, 'steps': 150} seed 1: n16 true-base -0.010 shuf-base -0.100 (216s)
+[1] cfg7 {'weighting': 'awr', 'buffer': True, 'steps': 150} seed 1: n16 true-base +0.090 shuf-base -0.070 (207s)

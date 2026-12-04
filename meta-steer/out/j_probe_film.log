@@ -1,0 +1,33 @@
+                          success  moved  lifted
+family             gamma                        
+pick-place-v3      1.0        0.0    0.2     0.0
+                   2.0        0.1    1.0     0.1
+                   4.0        0.2    0.9     0.4
+pick-place-wall-v3 1.0        0.0    0.0     0.0
+                   2.0        0.0    0.9     0.0
+                   4.0        0.1    1.0     0.3
+shelf-place-v3     1.0        0.0    0.0     0.0
+                   2.0        0.0    0.2     0.0
+                   4.0        0.0    0.9     0.1
+stick-pull-v3      1.0        0.0    0.1     0.0
+                   2.0        0.0    1.0     1.0
+                   4.0        0.0    1.0     0.7
+stick-push-v3      1.0        0.0    0.0     0.0
+                   2.0        0.0    0.0     0.0
+                   4.0        0.0    1.0     0.2
+                 family                   ctx  gamma  success  moved  lifted
+259       stick-pull-v3  handle-press-side-v3    2.0      0.0    1.0     1.0
+239       stick-pull-v3         basketball-v3    4.0      0.0    0.8     0.7
+262       stick-pull-v3       handle-press-v3    2.0      0.0    0.6     0.5
+8         pick-place-v3        disassemble-v3    4.0      0.2    0.8     0.4
+86   pick-place-wall-v3        disassemble-v3    4.0      0.1    0.7     0.3
+341       stick-push-v3       handle-press-v3    4.0      0.0    1.0     0.2
+338       stick-push-v3  handle-press-side-v3    4.0      0.0    0.9     0.2
+134  pick-place-wall-v3          push-back-v3    4.0      0.0    0.3     0.2
+32        pick-place-v3   handle-pull-side-v3    4.0      0.2    0.4     0.2
+104  pick-place-wall-v3  handle-press-side-v3    4.0      0.0    0.4     0.2
+59        pick-place-v3               push-v3    4.0      0.0    0.6     0.1
+329       stick-push-v3       faucet-close-v3    4.0      0.0    0.1     0.1
+209      shelf-place-v3        plate-slide-v3    4.0      0.0    0.1     0.1
+225      shelf-place-v3             soccer-v3    1.0      0.0    0.0     0.0
+223      shelf-place-v3         reach-wall-v3    2.0      0.0    0.0     0.0

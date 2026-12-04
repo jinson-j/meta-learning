@@ -1,0 +1,10 @@
+[0] coffee-button-v3           picked soccer-v3              (6-ep 1.00, ties 20) -> held-out14 1.00 vs base14 0.86 | uniform mix 1.00
+[0] coffee-push-v3             picked handle-pull-v3         (6-ep 0.67, ties 1) -> held-out14 0.36 vs base14 0.43 | uniform mix 0.15
+[0] drawer-open-v3             picked plate-slide-back-v3    (6-ep 1.00, ties 3) -> held-out14 0.86 vs base14 0.00 | uniform mix 0.00
+[0] pick-place-v3              picked peg-unplug-side-v3     (6-ep 0.00, ties 26) -> held-out14 0.00 vs base14 0.00 | uniform mix 0.00
+[0] sweep-into-v3              picked plate-slide-v3         (6-ep 0.33, ties 1) -> held-out14 0.29 vs base14 0.00 | uniform mix 0.00
+[0] button-press-topdown-v3    picked handle-press-v3        (6-ep 1.00, ties 17) -> held-out14 1.00 vs base14 1.00 | uniform mix 1.00
+[0] button-press-v3            picked door-close-v3          (6-ep 1.00, ties 7) -> held-out14 0.86 vs base14 0.21 | uniform mix 0.15
+[0] dial-turn-v3               picked faucet-close-v3        (6-ep 1.00, ties 5) -> held-out14 1.00 vs base14 0.36 | uniform mix 0.35
+[0] shelf-place-v3             picked basketball-v3          (6-ep 0.00, ties 26) -> held-out14 0.00 vs base14 0.00 | uniform mix 0.00
+[0] stick-push-v3              picked assembly-v3            (6-ep 0.00, ties 26) -> held-out14 0.00 vs base14 0.00 | uniform mix 0.00

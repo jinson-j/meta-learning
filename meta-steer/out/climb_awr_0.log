@@ -1,0 +1,4 @@
+[0] awr variant a true     seed 0: final dist to P' n0 0.099 n32 0.096 n64 0.100 n128 0.104 (76s)
+[0] awr variant b true     seed 0: final dist to P' n0 0.099 n32 0.094 n64 0.100 n128 0.103 (67s)
+[0] awr variant a true     seed 1: final dist to P' n0 0.099 n32 0.099 n64 0.111 n128 0.100 (67s)
+[0] awr variant b true     seed 1: final dist to P' n0 0.099 n32 0.101 n64 0.105 n128 0.097 (70s)

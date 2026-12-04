@@ -1,0 +1,2 @@
+cond,family,seed,shaped,success_n0,moved_n0,lifted_n0,min_hand_obj_n0,success_n64,moved_n64,lifted_n64,min_hand_obj_n64,success_n128,moved_n128,lifted_n128,min_hand_obj_n128,success_n256,moved_n256,lifted_n256,min_hand_obj_n256,success_n512,moved_n512,lifted_n512,min_hand_obj_n512,w_norm,retrieved,secs
+joint_g2,pick-place-v3,1,True,0.0,0.0,0.0,0.188006991147995,0.0,0.4,0.0,0.06339060962200165,0.0,0.35,0.0,0.05882255751639605,0.0,0.6,0.0,0.05333934612572193,0.0,0.75,0.0,0.05236504599452019,3.26,handle-pull-v3,223

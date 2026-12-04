@@ -1,0 +1,3 @@
+[0] bias sigma 0.1 variant b true    : final dist n0 0.099 n32 0.106 n64 0.109 n128 0.164 | train-time group final dist per round [0.133, 0.124, 0.177, 0.131, 0.193, 0.215] (68s)
+[0] bias sigma 0.2 variant b true    : final dist n0 0.099 n32 0.194 n64 0.199 n128 0.365 | train-time group final dist per round [0.16, 0.223, 0.283, 0.424, 0.397, 0.371] (69s)
+[0] bias sigma 0.4 variant b true    : final dist n0 0.099 n32 0.365 n64 0.360 n128 0.406 | train-time group final dist per round [0.209, 0.382, 0.467, 0.453, 0.45, 0.456] (69s)

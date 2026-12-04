@@ -1,0 +1,11 @@
+cfg,weighting,buffer,steps,seed,family,control,base20,n16,n32
+7,awr,True,150,0,soccer-v3,true,0.45,0.5,0.45
+7,awr,True,150,0,soccer-v3,shuffled,0.45,0.6,0.4
+7,awr,True,150,0,push-back-v3,true,0.6,0.6,0.6
+7,awr,True,150,0,push-back-v3,shuffled,0.6,0.6,0.6
+7,awr,True,150,0,handle-pull-side-v3,true,0.6,0.8,0.75
+7,awr,True,150,0,handle-pull-side-v3,shuffled,0.6,0.85,0.8
+7,awr,True,150,0,handle-pull-v3,true,0.75,0.7,0.8
+7,awr,True,150,0,handle-pull-v3,shuffled,0.75,0.7,0.8
+7,awr,True,150,0,peg-unplug-side-v3,true,0.75,0.9,0.9
+7,awr,True,150,0,peg-unplug-side-v3,shuffled,0.75,0.9,0.85

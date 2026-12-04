@@ -1,0 +1,2 @@
+cond,family,seed,shaped,success_n0,moved_n0,lifted_n0,min_hand_obj_n0,success_n64,moved_n64,lifted_n64,min_hand_obj_n64,success_n128,moved_n128,lifted_n128,min_hand_obj_n128,success_n256,moved_n256,lifted_n256,min_hand_obj_n256,success_n512,moved_n512,lifted_n512,min_hand_obj_n512,w_norm,retrieved,secs
+nz,pick-place-wall-v3,1,True,0.0,0.0,0.0,0.18385901749134065,0.0,0.0,0.0,0.18388081565499306,0.0,0.0,0.0,0.18373849242925644,0.0,0.0,0.0,0.18060750067234038,0.0,0.0,0.0,0.17201648317277432,4.926,,144
