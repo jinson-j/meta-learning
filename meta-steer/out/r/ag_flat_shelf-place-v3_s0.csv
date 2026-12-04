@@ -1,0 +1,2 @@
+cond,family,seed,success_n0,moved_n0,lifted_n0,success_n64,moved_n64,lifted_n64,success_n128,moved_n128,lifted_n128,success_n256,moved_n256,lifted_n256,success_n512,moved_n512,lifted_n512,gamma_n64,gamma_n128,gamma_n256,gamma_n512,retrieved,secs
+ag_flat,shelf-place-v3,0,0.0,0.0,0.0,0.0,0.3,0.0,0.0,0.85,0.0,0.0,0.5,0.0,0.0,0.55,0.0,2.0,2.371,2.382,2.656,soccer-v3,272

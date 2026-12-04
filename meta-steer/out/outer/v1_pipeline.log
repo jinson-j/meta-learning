@@ -1,0 +1,44 @@
+elite samples 34000 from 15 files
+step 500 loss 0.2199 (7s)
+step 1000 loss 0.2106 (13s)
+step 1500 loss 0.2182 (20s)
+step 2000 loss 0.2202 (27s)
+saved _v1A_it1
+elite samples 34000 from 15 files
+step 500 loss 0.2741 (7s)
+step 1000 loss 0.2708 (13s)
+step 1500 loss 0.2635 (20s)
+step 2000 loss 0.2892 (27s)
+saved _v1B_it1
+eval: 15 jobs
+{"run": "metaA", "tag": "_v1A_it1", "family": "drawer-open-v3", "seed": 0, "s_n0": 0.0, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "push-back-v3", "secs": 211}
+{"run": "metaA", "tag": "_v1A_it1", "family": "drawer-close-v3", "seed": 0, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 0.95, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-v3", "secs": 213}
+{"run": "metaA", "tag": "_v1A_it1", "family": "drawer-close-v3", "seed": 2, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-side-v3", "secs": 216}
+{"run": "metaA", "tag": "_v1A_it1", "family": "drawer-open-v3", "seed": 1, "s_n0": 0.0, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 0.9, "s_n512": 1.0, "retrieved": "plate-slide-back-side-v3", "secs": 218}
+{"run": "metaA", "tag": "_v1A_it1", "family": "drawer-close-v3", "seed": 1, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-side-v3", "secs": 218}
+{"run": "metaA", "tag": "_v1A_it1", "family": "drawer-open-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.65, "s_n128": 0.15, "s_n256": 1.0, "s_n512": 0.95, "retrieved": "handle-press-v3", "secs": 221}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-out-of-hole-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "window-open-v3", "secs": 238}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-out-of-hole-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "door-open-v3", "secs": 241}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-out-of-hole-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "door-open-v3", "secs": 242}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-place-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "plate-slide-back-v3", "secs": 250}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-place-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.05, "retrieved": "hammer-v3", "secs": 251}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-place-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 255}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-place-wall-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 260}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-place-wall-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 262}
+{"run": "metaA", "tag": "_v1A_it1", "family": "pick-place-wall-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 263}
+eval: 15 jobs
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-button-v3", "seed": 1, "s_n0": 0.9, "s_n64": 0.9, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "reach-v3", "secs": 204}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-button-v3", "seed": 2, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 205}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-button-v3", "seed": 0, "s_n0": 0.9, "s_n64": 0.9, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "reach-v3", "secs": 206}
+{"run": "metaB", "tag": "_v1B_it1", "family": "sweep-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.05, "s_n128": 0.1, "s_n256": 0.15, "s_n512": 0.2, "retrieved": "assembly-v3", "secs": 240}
+{"run": "metaB", "tag": "_v1B_it1", "family": "sweep-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.05, "s_n128": 0.2, "s_n256": 0.1, "s_n512": 0.25, "retrieved": "push-back-v3", "secs": 242}
+{"run": "metaB", "tag": "_v1B_it1", "family": "sweep-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.05, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.05, "retrieved": "push-back-v3", "secs": 242}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-push-v3", "seed": 1, "s_n0": 0.4, "s_n64": 0.95, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 0.85, "retrieved": "push-v3", "secs": 251}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-push-v3", "seed": 0, "s_n0": 0.4, "s_n64": 0.95, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "push-v3", "secs": 252}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-pull-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.65, "s_n128": 0.85, "s_n256": 0.95, "s_n512": 1.0, "retrieved": "handle-pull-side-v3", "secs": 253}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-push-v3", "seed": 2, "s_n0": 0.4, "s_n64": 0.9, "s_n128": 0.9, "s_n256": 0.85, "s_n512": 1.0, "retrieved": "push-back-v3", "secs": 253}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-pull-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.85, "s_n128": 0.85, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "basketball-v3", "secs": 255}
+{"run": "metaB", "tag": "_v1B_it1", "family": "coffee-pull-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.85, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 0.95, "retrieved": "basketball-v3", "secs": 256}
+{"run": "metaB", "tag": "_v1B_it1", "family": "sweep-into-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.2, "s_n128": 0.6, "s_n256": 0.8, "s_n512": 0.95, "retrieved": "push-v3", "secs": 264}
+{"run": "metaB", "tag": "_v1B_it1", "family": "sweep-into-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.75, "s_n128": 0.75, "s_n256": 0.7, "s_n512": 0.65, "retrieved": "peg-insert-side-v3", "secs": 266}
+{"run": "metaB", "tag": "_v1B_it1", "family": "sweep-into-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.05, "s_n128": 0.15, "s_n256": 0.9, "s_n512": 0.85, "retrieved": "window-close-v3", "secs": 266}

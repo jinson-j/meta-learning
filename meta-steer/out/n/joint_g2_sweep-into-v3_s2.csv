@@ -1,0 +1,2 @@
+cond,family,seed,shaped,success_n0,moved_n0,lifted_n0,min_hand_obj_n0,success_n64,moved_n64,lifted_n64,min_hand_obj_n64,success_n128,moved_n128,lifted_n128,min_hand_obj_n128,success_n256,moved_n256,lifted_n256,min_hand_obj_n256,success_n512,moved_n512,lifted_n512,min_hand_obj_n512,w_norm,retrieved,secs
+joint_g2,sweep-into-v3,2,False,0.0,0.95,0.0,0.05192993283271789,0.05,0.45,0.0,0.04873248478397727,0.0,0.75,0.0,0.05308571755886078,0.05,1.0,0.0,0.049216426257044074,0.65,1.0,0.0,0.030157123878598213,3.818,plate-slide-back-v3,178

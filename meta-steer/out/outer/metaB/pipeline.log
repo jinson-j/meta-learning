@@ -1,0 +1,90 @@
+collect: 15 jobs
+{"family": "drawer-open-v3", "seed": 112, "episodes": 256, "es_succ": 0.85, "elites": 40, "elite_succ": 1.0}
+{"family": "drawer-open-v3", "seed": 111, "episodes": 256, "es_succ": 0.677, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-open-v3", "seed": 110, "episodes": 256, "es_succ": 0.776, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-close-v3", "seed": 112, "episodes": 256, "es_succ": 0.963, "elites": 40, "elite_succ": 1.0}
+{"family": "drawer-close-v3", "seed": 110, "episodes": 256, "es_succ": 0.938, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-close-v3", "seed": 111, "episodes": 256, "es_succ": 0.839, "elites": 48, "elite_succ": 0.979}
+{"family": "pick-out-of-hole-v3", "seed": 111, "episodes": 256, "es_succ": 0.005, "elites": 48, "elite_succ": 0.021}
+{"family": "pick-out-of-hole-v3", "seed": 110, "episodes": 256, "es_succ": 0.01, "elites": 48, "elite_succ": 0.042}
+{"family": "pick-out-of-hole-v3", "seed": 112, "episodes": 256, "es_succ": 0.037, "elites": 40, "elite_succ": 0.125}
+{"family": "pick-place-v3", "seed": 111, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+{"family": "pick-place-v3", "seed": 112, "episodes": 256, "es_succ": 0.006, "elites": 40, "elite_succ": 0.025}
+{"family": "pick-place-v3", "seed": 110, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+{"family": "pick-place-wall-v3", "seed": 110, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+{"family": "pick-place-wall-v3", "seed": 112, "episodes": 256, "es_succ": 0.0, "elites": 40, "elite_succ": 0.0}
+{"family": "pick-place-wall-v3", "seed": 111, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+elite samples 34000 from 15 files
+step 500 loss 0.2621 (3s)
+step 1000 loss 0.2619 (6s)
+step 1500 loss 0.2563 (9s)
+step 2000 loss 0.2503 (12s)
+saved _metaB_it1
+collect: 15 jobs
+{"family": "drawer-open-v3", "seed": 121, "episodes": 256, "es_succ": 0.818, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-open-v3", "seed": 120, "episodes": 256, "es_succ": 0.818, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-open-v3", "seed": 122, "episodes": 256, "es_succ": 0.823, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-close-v3", "seed": 120, "episodes": 256, "es_succ": 0.828, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-close-v3", "seed": 122, "episodes": 256, "es_succ": 0.896, "elites": 48, "elite_succ": 1.0}
+{"family": "drawer-close-v3", "seed": 121, "episodes": 256, "es_succ": 0.906, "elites": 48, "elite_succ": 1.0}
+{"family": "pick-out-of-hole-v3", "seed": 121, "episodes": 256, "es_succ": 0.01, "elites": 48, "elite_succ": 0.042}
+{"family": "pick-out-of-hole-v3", "seed": 120, "episodes": 256, "es_succ": 0.089, "elites": 48, "elite_succ": 0.312}
+{"family": "pick-out-of-hole-v3", "seed": 122, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+{"family": "pick-place-v3", "seed": 122, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+{"family": "pick-place-v3", "seed": 120, "episodes": 256, "es_succ": 0.005, "elites": 48, "elite_succ": 0.021}
+{"family": "pick-place-v3", "seed": 121, "episodes": 256, "es_succ": 0.016, "elites": 48, "elite_succ": 0.062}
+{"family": "pick-place-wall-v3", "seed": 122, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+{"family": "pick-place-wall-v3", "seed": 120, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+{"family": "pick-place-wall-v3", "seed": 121, "episodes": 256, "es_succ": 0.0, "elites": 48, "elite_succ": 0.0}
+elite samples 70000 from 30 files
+step 500 loss 0.2806 (3s)
+step 1000 loss 0.2652 (6s)
+step 1500 loss 0.2753 (9s)
+step 2000 loss 0.2356 (12s)
+saved _metaB_it2
+eval: 45 jobs
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-button-v3", "seed": 0, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 202}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-button-v3", "seed": 2, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 204}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-button-v3", "seed": 1, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 206}
+{"run": "metaB", "tag": "_film_s1", "family": "sweep-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.1, "s_n128": 0.25, "s_n256": 0.55, "s_n512": 0.55, "retrieved": "plate-slide-side-v3", "secs": 243}
+{"run": "metaB", "tag": "_film_s1", "family": "sweep-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.1, "s_n128": 0.2, "s_n256": 0.35, "s_n512": 0.3, "retrieved": "plate-slide-side-v3", "secs": 245}
+{"run": "metaB", "tag": "_film_s1", "family": "sweep-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.05, "s_n512": 0.2, "retrieved": "push-v3", "secs": 246}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-push-v3", "seed": 0, "s_n0": 0.4, "s_n64": 0.95, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 0.9, "retrieved": "push-v3", "secs": 259}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-push-v3", "seed": 1, "s_n0": 0.4, "s_n64": 0.95, "s_n128": 1.0, "s_n256": 0.95, "s_n512": 0.95, "retrieved": "push-v3", "secs": 261}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-push-v3", "seed": 2, "s_n0": 0.4, "s_n64": 0.95, "s_n128": 1.0, "s_n256": 0.9, "s_n512": 0.8, "retrieved": "push-v3", "secs": 262}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-pull-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.8, "s_n128": 0.9, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "basketball-v3", "secs": 264}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-pull-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.8, "s_n128": 0.95, "s_n256": 0.9, "s_n512": 0.95, "retrieved": "push-wall-v3", "secs": 268}
+{"run": "metaB", "tag": "_film_s1", "family": "coffee-pull-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.65, "s_n128": 0.95, "s_n256": 0.9, "s_n512": 1.0, "retrieved": "push-v3", "secs": 271}
+{"run": "metaB", "tag": "_film_s1", "family": "sweep-into-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.45, "s_n128": 0.7, "s_n256": 0.5, "s_n512": 0.6, "retrieved": "peg-insert-side-v3", "secs": 278}
+{"run": "metaB", "tag": "_film_s1", "family": "sweep-into-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.45, "s_n128": 0.75, "s_n256": 0.85, "s_n512": 0.55, "retrieved": "peg-insert-side-v3", "secs": 279}
+{"run": "metaB", "tag": "_film_s1", "family": "sweep-into-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.45, "s_n128": 0.55, "s_n256": 0.75, "s_n512": 0.75, "retrieved": "peg-insert-side-v3", "secs": 289}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-button-v3", "seed": 0, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "push-wall-v3", "secs": 204}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-button-v3", "seed": 1, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "push-v3", "secs": 201}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-pull-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.8, "s_n128": 0.9, "s_n256": 0.9, "s_n512": 0.9, "retrieved": "push-v3", "secs": 267}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-push-v3", "seed": 0, "s_n0": 0.4, "s_n64": 0.5, "s_n128": 0.9, "s_n256": 0.75, "s_n512": 0.55, "retrieved": "disassemble-v3", "secs": 267}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-button-v3", "seed": 2, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "basketball-v3", "secs": 206}
+{"run": "metaB", "tag": "_metaB_it2", "family": "sweep-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.05, "s_n256": 0.15, "s_n512": 0.1, "retrieved": "push-back-v3", "secs": 248}
+{"run": "metaB", "tag": "_metaB_it2", "family": "sweep-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "window-open-v3", "secs": 247}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-pull-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.8, "s_n128": 0.8, "s_n256": 0.9, "s_n512": 0.9, "retrieved": "push-v3", "secs": 261}
+{"run": "metaB", "tag": "_metaB_it2", "family": "sweep-into-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.5, "s_n128": 0.75, "s_n256": 0.75, "s_n512": 0.95, "retrieved": "push-v3", "secs": 277}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-push-v3", "seed": 1, "s_n0": 0.4, "s_n64": 0.7, "s_n128": 0.85, "s_n256": 0.8, "s_n512": 0.8, "retrieved": "push-v3", "secs": 263}
+{"run": "metaB", "tag": "_metaB_it2", "family": "sweep-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "window-open-v3", "secs": 247}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-push-v3", "seed": 2, "s_n0": 0.4, "s_n64": 0.9, "s_n128": 0.7, "s_n256": 0.6, "s_n512": 0.65, "retrieved": "handle-press-side-v3", "secs": 260}
+{"run": "metaB", "tag": "_metaB_it2", "family": "coffee-pull-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.8, "s_n128": 0.75, "s_n256": 0.95, "s_n512": 0.9, "retrieved": "push-v3", "secs": 268}
+{"run": "metaB", "tag": "_metaB_it2", "family": "sweep-into-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.1, "s_n128": 0.25, "s_n256": 0.85, "s_n512": 0.8, "retrieved": "window-close-v3", "secs": 282}
+{"run": "metaB", "tag": "_metaB_it2", "family": "sweep-into-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.5, "s_n128": 0.7, "s_n256": 0.9, "s_n512": 1.0, "retrieved": "push-v3", "secs": 276}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-button-v3", "seed": 0, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 205}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-button-v3", "seed": 1, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 202}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-pull-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.8, "s_n128": 0.75, "s_n256": 0.4, "s_n512": 0.95, "retrieved": "basketball-v3", "secs": 265}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "sweep-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.15, "s_n256": 0.3, "s_n512": 0.6, "retrieved": "plate-slide-side-v3", "secs": 243}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-push-v3", "seed": 0, "s_n0": 0.4, "s_n64": 1.0, "s_n128": 0.95, "s_n256": 0.95, "s_n512": 0.95, "retrieved": "push-v3", "secs": 254}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-button-v3", "seed": 2, "s_n0": 0.9, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "plate-slide-v3", "secs": 200}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "sweep-into-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.15, "s_n128": 0.7, "s_n256": 0.5, "s_n512": 0.45, "retrieved": "peg-insert-side-v3", "secs": 269}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "sweep-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.05, "s_n256": 0.15, "s_n512": 0.4, "retrieved": "assembly-v3", "secs": 235}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-push-v3", "seed": 1, "s_n0": 0.4, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 0.95, "s_n512": 1.0, "retrieved": "push-v3", "secs": 239}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-pull-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.75, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 0.9, "retrieved": "push-wall-v3", "secs": 254}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "sweep-into-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.3, "s_n128": 0.35, "s_n256": 0.4, "s_n512": 0.5, "retrieved": "plate-slide-v3", "secs": 245}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "sweep-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.1, "s_n256": 0.15, "s_n512": 0.4, "retrieved": "assembly-v3", "secs": 224}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-push-v3", "seed": 2, "s_n0": 0.4, "s_n64": 0.5, "s_n128": 0.45, "s_n256": 0.5, "s_n512": 0.55, "retrieved": "door-close-v3", "secs": 239}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "coffee-pull-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.8, "s_n128": 0.75, "s_n256": 0.9, "s_n512": 0.9, "retrieved": "basketball-v3", "secs": 240}
+{"run": "metaB", "tag": "_ctrlA_it2", "family": "sweep-into-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.15, "s_n128": 0.6, "s_n256": 0.5, "s_n512": 0.9, "retrieved": "peg-insert-side-v3", "secs": 231}

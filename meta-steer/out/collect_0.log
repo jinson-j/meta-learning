@@ -1,0 +1,13 @@
+[0] assembly-v3: kept 100/100 eps, 10620 steps, 9s
+[0] disassemble-v3: kept 100/118 eps, 11035 steps, 11s
+[0] door-open-v3: kept 100/107 eps, 9432 steps, 10s
+[0] faucet-open-v3: kept 100/100 eps, 7187 steps, 7s
+[0] handle-press-side-v3: kept 100/100 eps, 5227 steps, 7s
+[0] handle-pull-side-v3: kept 100/107 eps, 9467 steps, 9s
+[0] peg-insert-side-v3: kept 100/120 eps, 11970 steps, 14s
+[0] plate-slide-back-side-v3: kept 100/100 eps, 5777 steps, 9s
+[0] plate-slide-side-v3: kept 100/101 eps, 5998 steps, 12s
+[0] push-back-v3: kept 100/140 eps, 10171 steps, 20s
+[0] push-wall-v3: kept 100/100 eps, 9028 steps, 17s
+[0] reach-wall-v3: kept 100/100 eps, 5819 steps, 7s
+[0] window-close-v3: kept 100/100 eps, 9394 steps, 6s

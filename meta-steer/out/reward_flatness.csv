@@ -1,0 +1,14 @@
+family,kind,succ,ret_mean,ret_sd,min_hand_obj_dist_mean,obj_moved_frac
+pick-place,hard,0.0,2.124,0.326,0.187,0.0
+pick-place-wall,hard,0.0,0.0,0.0,0.183,0.0
+shelf-place,hard,0.0,0.0,0.0,0.192,0.0
+stick-pull,hard,0.0,10.046,1.351,0.127,0.0
+stick-push,hard,0.0,2.578,0.172,0.184,0.0
+lever-pull,hard,0.0,42.69,28.549,0.141,0.0
+pick-out-of-hole,hard,0.0,11.871,10.663,0.028,1.0
+coffee-push,hard,0.35,90.25,106.779,0.091,1.0
+soccer,covered,0.3,600.372,541.306,0.046,1.0
+push-back,covered,0.85,310.883,304.946,0.044,0.85
+basketball,covered,0.95,1229.709,283.479,0.032,1.0
+handle-pull,covered,0.7,557.353,375.937,0.03,1.0
+peg-unplug-side,covered,0.75,442.95,242.047,0.012,0.85

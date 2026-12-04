@@ -1,0 +1,4 @@
+[1] pick-place-wall-v3     true     base 0.00 n32 0.00 n64 0.00 n128 0.00 n256 0.00 n512 0.00 | ret r1-8 0 r57-64 0 (220s)
+[1] stick-pull-v3          true     base 0.00 n32 0.00 n64 0.00 n128 0.00 n256 0.00 n512 0.00 | ret r1-8 10 r57-64 11 (277s)
+[1] lever-pull-v3          true     base 0.00 n32 0.00 n64 0.00 n128 0.00 n256 0.00 n512 0.00 | ret r1-8 45 r57-64 47 (220s)
+[1] coffee-push-v3         true     base 0.45 n32 0.35 n64 0.35 n128 0.20 n256 0.30 n512 0.35 | ret r1-8 70 r57-64 82 (280s)

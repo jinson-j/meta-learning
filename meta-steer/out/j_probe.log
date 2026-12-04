@@ -1,0 +1,33 @@
+                          success  moved  lifted
+family             gamma                        
+pick-place-v3      1.0        0.0    0.2     0.0
+                   2.0        0.0    0.5     0.0
+                   4.0        0.1    0.8     0.2
+pick-place-wall-v3 1.0        0.0    0.0     0.0
+                   2.0        0.0    0.3     0.0
+                   4.0        0.1    1.0     0.2
+shelf-place-v3     1.0        0.0    0.0     0.0
+                   2.0        0.0    0.5     0.0
+                   4.0        0.0    0.6     0.0
+stick-pull-v3      1.0        0.0    0.3     0.2
+                   2.0        0.0    1.0     0.7
+                   4.0        0.0    1.0     0.6
+stick-push-v3      1.0        0.0    0.0     0.0
+                   2.0        0.0    0.0     0.0
+                   4.0        0.0    0.0     0.0
+                 family                       ctx  gamma  success  moved  lifted
+295       stick-pull-v3              push-wall-v3    2.0      0.0    1.0     0.7
+304       stick-pull-v3                 soccer-v3    2.0      0.0    0.8     0.6
+305       stick-pull-v3                 soccer-v3    4.0      0.0    1.0     0.6
+38        pick-place-v3        peg-insert-side-v3    4.0      0.1    0.8     0.2
+116  pick-place-wall-v3        peg-insert-side-v3    4.0      0.1    0.4     0.2
+86   pick-place-wall-v3            disassemble-v3    4.0      0.0    0.6     0.1
+8         pick-place-v3            disassemble-v3    4.0      0.0    0.7     0.1
+219      shelf-place-v3                  reach-v3    1.0      0.0    0.0     0.0
+218      shelf-place-v3              push-wall-v3    4.0      0.0    0.0     0.0
+217      shelf-place-v3              push-wall-v3    2.0      0.0    0.0     0.0
+0         pick-place-v3               assembly-v3    1.0      0.0    0.0     0.0
+356       stick-push-v3  plate-slide-back-side-v3    4.0      0.0    0.0     0.0
+365       stick-push-v3            plate-slide-v3    4.0      0.0    0.0     0.0
+364       stick-push-v3            plate-slide-v3    2.0      0.0    0.0     0.0
+88   pick-place-wall-v3             door-close-v3    2.0      0.0    0.0     0.0

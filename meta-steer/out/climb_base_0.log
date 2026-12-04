@@ -1,0 +1,5 @@
+DIAG unsteered base on 16 adaptation instances: std Phi'(s0)=0.0360  std Phi'(sT)=0.0117  std(sT-s0)=0.0453  mean final dist=0.1056
+[0] base variant a true     seed 0: final dist to P' n0 0.099 n32 0.103 n64 0.107 n128 0.105 (70s)
+[0] base variant b true     seed 0: final dist to P' n0 0.099 n32 0.097 n64 0.096 n128 0.098 (68s)
+[0] base variant a true     seed 1: final dist to P' n0 0.099 n32 0.099 n64 0.106 n128 0.105 (69s)
+[0] base variant b true     seed 1: final dist to P' n0 0.099 n32 0.096 n64 0.100 n128 0.102 (66s)

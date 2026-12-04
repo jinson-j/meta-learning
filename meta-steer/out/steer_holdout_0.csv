@@ -1,0 +1,11 @@
+target,picked,n_tied,sel6,base14,picked14,n14,uniform_mix20,median_proxy6
+coffee-button-v3,soccer-v3,20,1.0,0.8571428571428571,1.0,14,1.0,1.0
+coffee-push-v3,handle-pull-v3,1,0.6666666666666666,0.42857142857142855,0.35714285714285715,14,0.15,0.0
+drawer-open-v3,plate-slide-back-v3,3,1.0,0.0,0.8571428571428571,14,0.0,0.0
+pick-place-v3,peg-unplug-side-v3,26,0.0,0.0,0.0,14,0.0,0.0
+sweep-into-v3,plate-slide-v3,1,0.3333333333333333,0.0,0.2857142857142857,14,0.0,0.0
+button-press-topdown-v3,handle-press-v3,17,1.0,1.0,1.0,14,1.0,1.0
+button-press-v3,door-close-v3,7,1.0,0.21428571428571427,0.8571428571428571,14,0.15,0.0833333333333333
+dial-turn-v3,faucet-close-v3,5,1.0,0.35714285714285715,1.0,14,0.35,0.41666666666666663
+shelf-place-v3,basketball-v3,26,0.0,0.0,0.0,14,0.0,0.0
+stick-push-v3,assembly-v3,26,0.0,0.0,0.0,14,0.0,0.0

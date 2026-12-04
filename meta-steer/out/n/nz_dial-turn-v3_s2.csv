@@ -1,0 +1,2 @@
+cond,family,seed,shaped,success_n0,moved_n0,lifted_n0,min_hand_obj_n0,success_n64,moved_n64,lifted_n64,min_hand_obj_n64,success_n128,moved_n128,lifted_n128,min_hand_obj_n128,success_n256,moved_n256,lifted_n256,min_hand_obj_n256,success_n512,moved_n512,lifted_n512,min_hand_obj_n512,w_norm,retrieved,secs
+nz,dial-turn-v3,2,False,0.3,0.3,0.0,0.09430484957993031,0.35,0.35,0.0,0.09163236394524574,0.3,0.4,0.0,0.0907718850299716,0.4,0.45,0.0,0.08599038235843182,0.6,0.65,0.0,0.0764168793335557,4.184,,104

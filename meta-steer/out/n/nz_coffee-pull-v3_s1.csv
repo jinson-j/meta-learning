@@ -1,0 +1,2 @@
+cond,family,seed,shaped,success_n0,moved_n0,lifted_n0,min_hand_obj_n0,success_n64,moved_n64,lifted_n64,min_hand_obj_n64,success_n128,moved_n128,lifted_n128,min_hand_obj_n128,success_n256,moved_n256,lifted_n256,min_hand_obj_n256,success_n512,moved_n512,lifted_n512,min_hand_obj_n512,w_norm,retrieved,secs
+nz,coffee-pull-v3,1,False,0.0,0.05,0.05,0.13244174961000682,0.0,0.1,0.05,0.12987166009843348,0.0,0.1,0.0,0.12560735940933226,0.0,0.15,0.1,0.1059350786730647,0.0,0.3,0.15,0.1017371391877532,5.229,,140

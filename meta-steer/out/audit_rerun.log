@@ -1,0 +1,19 @@
+PASS 1 convention consistency (150 steps, as declared)  | g=1: 0.049<0.165&<0.10 ; g=0.4: 0.066<=0.331
+PASS 2a weight selectivity (150 steps, as declared)  | 0.793 > 0.60
+PASS 2b zero-weight episode is excluded from the fit set (pack)
+PASS 3 base and reference bit-identical, task proxy changed
+PASS 3b base/ref have requires_grad False and received no grads
+PASS 4a advantages: mean 0 and order preserving
+PASS 4b relu weights keep exactly above-mean episodes
+PASS 4c shuffled control is a permutation of the same advantages
+PASS 4d awr weights = min(exp(A),20), all positive
+PASS 4e pack: row count, obs/chunk alignment and per-row weights correct
+PASS 4f constant returns -> zero advantages, no NaN, no update (pack returns None)
+PASS 5a number of logged replans = ceil(T/EXEC)  | 50 logs for 200 steps
+PASS 5b logged chunk[:EXEC] == actions actually executed
+PASS 5c logged obs == normalised obs at the replan step
+PASS 5d steering hook is live in the rollout path (steered != unsteered sample from the same noise)  | mean|diff| = 0.3581
+PASS 5e logged chunks == executed actions with act_noise on (and the behaviour differs from the noise-free rollout)
+PASS 5e logged chunks == executed actions with episode_bias on (and the behaviour differs from the noise-free rollout)
+SUMMARY: 17 of 17 checks passed
+ALL PASS

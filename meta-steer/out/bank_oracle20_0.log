@@ -1,0 +1,4 @@
+[0] bank drawer-open-v3     base 0.00 best proxy window-open-v3 1.00 (gain +1.00) (311s)
+[0] bank button-press-v3    base 0.20 best proxy disassemble-v3 1.00 (gain +0.80) (224s)
+[0] bank coffee-pull-v3     base 0.00 best proxy push-v3 0.45 (gain +0.45) (294s)
+[0] bank sweep-into-v3      base 0.00 best proxy plate-slide-v3 0.30 (gain +0.30) (219s)

@@ -1,0 +1,4 @@
+[1] push-back-v3           true     base 0.60 n8 0.60 n16 0.55 n32 0.55 (32s)
+[1] push-back-v3           shuffled base 0.60 n8 0.70 n16 0.60 n32 0.55 (59s)
+[1] handle-pull-v3         true     base 0.75 n8 0.75 n16 0.60 n32 0.70 (25s)
+[1] handle-pull-v3         shuffled base 0.75 n8 0.75 n16 0.70 n32 0.60 (46s)

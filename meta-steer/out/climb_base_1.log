@@ -1,0 +1,4 @@
+[1] base variant a shuffled seed 0: final dist to P' n0 0.099 n32 0.098 n64 0.101 n128 0.102 (69s)
+[1] base variant b shuffled seed 0: final dist to P' n0 0.099 n32 0.101 n64 0.100 n128 0.099 (68s)
+[1] base variant a shuffled seed 1: final dist to P' n0 0.099 n32 0.100 n64 0.099 n128 0.103 (68s)
+[1] base variant b shuffled seed 1: final dist to P' n0 0.099 n32 0.104 n64 0.101 n128 0.104 (67s)

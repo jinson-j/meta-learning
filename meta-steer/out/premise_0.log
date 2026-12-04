@@ -1,0 +1,4 @@
+[0] pick-place-v3          true     base 0.00 n32 0.00 n64 0.00 n128 0.00 n256 0.00 n512 0.00 | ret r1-8 2 r57-64 2 (268s)
+[0] shelf-place-v3         true     base 0.00 n32 0.00 n64 0.00 n128 0.00 n256 0.00 n512 0.00 | ret r1-8 0 r57-64 0 (227s)
+[0] stick-push-v3          true     base 0.00 n32 0.00 n64 0.00 n128 0.00 n256 0.00 n512 0.00 | ret r1-8 3 r57-64 3 (284s)
+[0] pick-out-of-hole-v3    true     base 0.00 n32 0.00 n64 0.00 n128 0.00 n256 0.00 n512 0.00 | ret r1-8 10 r57-64 13 (224s)

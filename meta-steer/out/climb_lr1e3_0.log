@@ -1,0 +1,4 @@
+[0] lr1e3 variant a true     seed 0: final dist to P' n0 0.099 n32 0.106 n64 0.097 n128 0.106 (76s)
+[0] lr1e3 variant b true     seed 0: final dist to P' n0 0.099 n32 0.094 n64 0.094 n128 0.093 (70s)
+[0] lr1e3 variant a true     seed 1: final dist to P' n0 0.099 n32 0.104 n64 0.105 n128 0.097 (71s)
+[0] lr1e3 variant b true     seed 1: final dist to P' n0 0.099 n32 0.107 n64 0.101 n128 0.096 (70s)

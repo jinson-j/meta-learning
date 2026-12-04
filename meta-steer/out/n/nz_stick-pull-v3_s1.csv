@@ -1,0 +1,2 @@
+cond,family,seed,shaped,success_n0,moved_n0,lifted_n0,min_hand_obj_n0,success_n64,moved_n64,lifted_n64,min_hand_obj_n64,success_n128,moved_n128,lifted_n128,min_hand_obj_n128,success_n256,moved_n256,lifted_n256,min_hand_obj_n256,success_n512,moved_n512,lifted_n512,min_hand_obj_n512,w_norm,retrieved,secs
+nz,stick-pull-v3,1,True,0.0,0.0,0.0,0.13105194009840487,0.0,0.0,0.0,0.12875187434256077,0.0,0.0,0.0,0.12722389213740826,0.0,0.0,0.0,0.12259877845644951,0.0,0.0,0.0,0.11205284260213375,4.463,,148

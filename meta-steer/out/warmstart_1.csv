@@ -1,0 +1,16 @@
+family,rep,pick,control,start,n16,n32,n64
+dial-turn-v3,0,door-close-v3,true,0.75,0.8,0.9,1.0
+sweep-v3,0,plate-slide-back-side-v3,true,0.3,0.7,0.55,0.6
+drawer-close-v3,1,faucet-open-v3,true,0.25,0.6,0.6,0.6
+coffee-pull-v3,1,push-back-v3,true,0.4,0.3,0.35,0.35
+sweep-into-v3,1,handle-press-v3,true,0.2,0.3,0.3,0.4
+dial-turn-v3,2,faucet-close-v3,true,1.0,1.0,1.0,1.0
+sweep-v3,2,plate-slide-back-side-v3,true,0.3,0.6,0.65,0.45
+drawer-close-v3,0,plate-slide-v3,shuffled,1.0,1.0,1.0,1.0
+coffee-pull-v3,0,assembly-v3,shuffled,0.15,0.1,0.1,0.15
+sweep-into-v3,0,handle-press-v3,shuffled,0.2,0.3,0.3,0.3
+dial-turn-v3,1,door-close-v3,shuffled,0.75,1.0,1.0,1.0
+sweep-v3,1,plate-slide-back-side-v3,shuffled,0.3,0.6,0.65,0.25
+drawer-close-v3,2,plate-slide-v3,shuffled,1.0,1.0,1.0,1.0
+coffee-pull-v3,2,push-back-v3,shuffled,0.4,0.35,0.55,0.3
+sweep-into-v3,2,handle-press-v3,shuffled,0.2,0.35,0.3,0.3

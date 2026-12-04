@@ -1,0 +1,83 @@
+elite samples 34000 from 15 files
+step 500 loss 0.2106 (3s)
+step 1000 loss 0.2129 (6s)
+step 1500 loss 0.2055 (9s)
+step 2000 loss 0.2095 (12s)
+saved _metaA_it1
+collect: 15 jobs
+{"family": "coffee-button-v3", "seed": 122, "episodes": 256, "es_succ": 0.974, "elites": 48, "elite_succ": 1.0}
+{"family": "coffee-button-v3", "seed": 121, "episodes": 256, "es_succ": 0.964, "elites": 48, "elite_succ": 1.0}
+{"family": "coffee-button-v3", "seed": 120, "episodes": 256, "es_succ": 0.953, "elites": 48, "elite_succ": 1.0}
+{"family": "sweep-v3", "seed": 121, "episodes": 256, "es_succ": 0.146, "elites": 48, "elite_succ": 0.5}
+{"family": "sweep-v3", "seed": 120, "episodes": 256, "es_succ": 0.021, "elites": 48, "elite_succ": 0.083}
+{"family": "sweep-v3", "seed": 122, "episodes": 256, "es_succ": 0.115, "elites": 48, "elite_succ": 0.438}
+{"family": "coffee-push-v3", "seed": 122, "episodes": 256, "es_succ": 0.755, "elites": 48, "elite_succ": 1.0}
+{"family": "sweep-into-v3", "seed": 120, "episodes": 256, "es_succ": 0.688, "elites": 48, "elite_succ": 0.896}
+{"family": "coffee-push-v3", "seed": 120, "episodes": 256, "es_succ": 0.844, "elites": 48, "elite_succ": 1.0}
+{"family": "coffee-pull-v3", "seed": 120, "episodes": 256, "es_succ": 0.354, "elites": 48, "elite_succ": 0.896}
+{"family": "coffee-push-v3", "seed": 121, "episodes": 256, "es_succ": 0.807, "elites": 48, "elite_succ": 1.0}
+{"family": "coffee-pull-v3", "seed": 122, "episodes": 256, "es_succ": 0.432, "elites": 48, "elite_succ": 0.979}
+{"family": "coffee-pull-v3", "seed": 121, "episodes": 256, "es_succ": 0.531, "elites": 48, "elite_succ": 0.979}
+{"family": "sweep-into-v3", "seed": 121, "episodes": 256, "es_succ": 0.505, "elites": 48, "elite_succ": 0.854}
+{"family": "sweep-into-v3", "seed": 122, "episodes": 256, "es_succ": 0.208, "elites": 48, "elite_succ": 0.688}
+elite samples 70000 from 30 files
+step 500 loss 0.2329 (3s)
+step 1000 loss 0.2331 (6s)
+step 1500 loss 0.2297 (9s)
+step 2000 loss 0.2132 (12s)
+saved _metaA_it2
+step 500 loss 0.2027 (3s)
+step 1000 loss 0.2155 (6s)
+step 1500 loss 0.2137 (9s)
+step 2000 loss 0.2052 (12s)
+step 2500 loss 0.2162 (15s)
+step 3000 loss 0.2276 (18s)
+step 3500 loss 0.2199 (21s)
+step 4000 loss 0.2104 (24s)
+saved _ctrlA_it2
+eval: 45 jobs
+{"run": "metaA", "tag": "_film_s1", "family": "drawer-open-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.75, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 211}
+{"run": "metaA", "tag": "_film_s1", "family": "drawer-open-v3", "seed": 2, "s_n0": 0.0, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "plate-slide-back-side-v3", "secs": 213}
+{"run": "metaA", "tag": "_film_s1", "family": "drawer-open-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.75, "s_n128": 0.8, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "disassemble-v3", "secs": 216}
+{"run": "metaA", "tag": "_film_s1", "family": "drawer-close-v3", "seed": 2, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-side-v3", "secs": 218}
+{"run": "metaA", "tag": "_film_s1", "family": "drawer-close-v3", "seed": 0, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 0.95, "s_n512": 1.0, "retrieved": "peg-insert-side-v3", "secs": 219}
+{"run": "metaA", "tag": "_film_s1", "family": "drawer-close-v3", "seed": 1, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "peg-insert-side-v3", "secs": 219}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-out-of-hole-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "door-open-v3", "secs": 244}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-out-of-hole-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "window-open-v3", "secs": 246}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-out-of-hole-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "window-open-v3", "secs": 247}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-place-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 265}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-place-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "plate-slide-back-v3", "secs": 265}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-place-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 266}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-place-wall-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 280}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-place-wall-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 281}
+{"run": "metaA", "tag": "_film_s1", "family": "pick-place-wall-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 283}
+{"run": "metaA", "tag": "_metaA_it2", "family": "drawer-close-v3", "seed": 0, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "peg-insert-side-v3", "secs": 217}
+{"run": "metaA", "tag": "_metaA_it2", "family": "drawer-open-v3", "seed": 0, "s_n0": 0.0, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 0.9, "retrieved": "plate-slide-back-side-v3", "secs": 220}
+{"run": "metaA", "tag": "_metaA_it2", "family": "drawer-close-v3", "seed": 1, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-v3", "secs": 218}
+{"run": "metaA", "tag": "_metaA_it2", "family": "drawer-open-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.4, "s_n128": 0.7, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "soccer-v3", "secs": 222}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-out-of-hole-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.15, "retrieved": "door-open-v3", "secs": 252}
+{"run": "metaA", "tag": "_metaA_it2", "family": "drawer-close-v3", "seed": 2, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 0.95, "retrieved": "peg-insert-side-v3", "secs": 221}
+{"run": "metaA", "tag": "_metaA_it2", "family": "drawer-open-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.75, "s_n128": 0.75, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 221}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-place-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "plate-slide-back-v3", "secs": 271}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-out-of-hole-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.05, "s_n256": 0.05, "s_n512": 0.1, "retrieved": "push-v3", "secs": 249}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-place-wall-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 284}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-place-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 270}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-out-of-hole-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.05, "s_n512": 0.15, "retrieved": "push-v3", "secs": 249}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-place-wall-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 286}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-place-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 275}
+{"run": "metaA", "tag": "_metaA_it2", "family": "pick-place-wall-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 287}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "drawer-close-v3", "seed": 0, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-side-v3", "secs": 215}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "drawer-open-v3", "seed": 0, "s_n0": 0.0, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 213}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-out-of-hole-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.05, "retrieved": "handle-pull-side-v3", "secs": 256}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "drawer-open-v3", "seed": 1, "s_n0": 0.0, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 208}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "drawer-close-v3", "seed": 1, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 0.9, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-v3", "secs": 210}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-place-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 254}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "drawer-close-v3", "seed": 2, "s_n0": 0.15, "s_n64": 1.0, "s_n128": 1.0, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-pull-side-v3", "secs": 204}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-out-of-hole-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.15, "retrieved": "push-wall-v3", "secs": 236}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "drawer-open-v3", "seed": 2, "s_n0": 0.0, "s_n64": 1.0, "s_n128": 0.95, "s_n256": 1.0, "s_n512": 1.0, "retrieved": "handle-press-v3", "secs": 199}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-place-wall-v3", "seed": 0, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "soccer-v3", "secs": 266}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-place-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 245}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-place-wall-v3", "seed": 1, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 248}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-out-of-hole-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "door-open-v3", "secs": 211}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-place-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 222}
+{"run": "metaA", "tag": "_ctrlA_it2", "family": "pick-place-wall-v3", "seed": 2, "s_n0": 0.0, "s_n64": 0.0, "s_n128": 0.0, "s_n256": 0.0, "s_n512": 0.0, "retrieved": "handle-pull-v3", "secs": 219}

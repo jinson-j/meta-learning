@@ -1,0 +1,13 @@
+[1] basketball-v3: kept 100/105 eps, 11124 steps, 8s
+[1] door-close-v3: kept 100/100 eps, 8022 steps, 9s
+[1] faucet-close-v3: kept 100/100 eps, 7682 steps, 7s
+[1] hammer-v3: kept 100/100 eps, 7704 steps, 9s
+[1] handle-press-v3: kept 100/100 eps, 4311 steps, 7s
+[1] handle-pull-v3: kept 100/100 eps, 11635 steps, 7s
+[1] peg-unplug-side-v3: kept 100/101 eps, 12529 steps, 9s
+[1] plate-slide-back-v3: kept 100/100 eps, 7187 steps, 8s
+[1] plate-slide-v3: kept 100/100 eps, 6148 steps, 9s
+[1] push-v3: kept 100/100 eps, 7376 steps, 17s
+[1] reach-v3: kept 100/100 eps, 6215 steps, 8s
+[1] soccer-v3: kept 100/115 eps, 8105 steps, 20s
+[1] window-open-v3: kept 100/100 eps, 9901 steps, 7s

@@ -1,0 +1,15 @@
+params 619552 families 26 samples 219064
+step 2000 train 0.2523 | eval loss with own context 0.2456 vs null context 0.2781 | 63s
+step 4000 train 0.1838 | eval loss with own context 0.1868 vs null context 0.2041 | 123s
+step 6000 train 0.1583 | eval loss with own context 0.1604 vs null context 0.1713 | 172s
+step 8000 train 0.1434 | eval loss with own context 0.1440 vs null context 0.1533 | 210s
+step 10000 train 0.1433 | eval loss with own context 0.1320 vs null context 0.1391 | 247s
+step 12000 train 0.1156 | eval loss with own context 0.1243 vs null context 0.1299 | 287s
+step 14000 train 0.1156 | eval loss with own context 0.1156 vs null context 0.1215 | 325s
+step 16000 train 0.0993 | eval loss with own context 0.1104 vs null context 0.1160 | 365s
+step 18000 train 0.1010 | eval loss with own context 0.1048 vs null context 0.1101 | 403s
+step 20000 train 0.0986 | eval loss with own context 0.1016 vs null context 0.1070 | 443s
+step 22000 train 0.1071 | eval loss with own context 0.0993 vs null context 0.1046 | 484s
+step 24000 train 0.0985 | eval loss with own context 0.0987 vs null context 0.1038 | 524s
+context rms per dim 0.918 mean norm 3.551
+saved

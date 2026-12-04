@@ -1,0 +1,6 @@
+[0] soccer-v3              true     base 0.45 n8 0.45 n16 0.40 n32 0.40 (34s)
+[0] soccer-v3              shuffled base 0.45 n8 0.15 n16 0.05 n32 0.20 (67s)
+[0] handle-pull-side-v3    true     base 0.60 n8 0.65 n16 0.65 n32 0.70 (24s)
+[0] handle-pull-side-v3    shuffled base 0.60 n8 0.75 n16 0.80 n32 0.70 (43s)
+[0] peg-unplug-side-v3     true     base 0.75 n8 0.95 n16 1.00 n32 0.85 (25s)
+[0] peg-unplug-side-v3     shuffled base 0.75 n8 0.90 n16 1.00 n32 0.85 (46s)

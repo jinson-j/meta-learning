@@ -1,0 +1,2 @@
+cond,family,seed,success_n0,moved_n0,lifted_n0,success_n64,moved_n64,lifted_n64,success_n128,moved_n128,lifted_n128,success_n256,moved_n256,lifted_n256,success_n512,moved_n512,lifted_n512,gamma_n64,gamma_n128,gamma_n256,gamma_n512,retrieved,secs
+ag_fam7,coffee-pull-v3,0,0.0,0.05,0.05,0.45,1.0,0.4,0.5,1.0,0.45,0.7,1.0,0.25,0.7,1.0,0.45,2.0,1.914,1.839,1.558,push-v3,245
