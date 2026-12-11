@@ -1,0 +1,1 @@
+{"arm": "RAND", "task": "hand-insert-v3", "seed": 0, "final": 0.0, "per_final": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "adaptation_successes": 37, "n_sel": 520, "secs": 298}

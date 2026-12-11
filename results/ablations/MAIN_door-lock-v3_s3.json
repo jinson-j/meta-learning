@@ -1,0 +1,1 @@
+{"arm": "MAIN", "task": "door-lock-v3", "seed": 3, "sel_eval": 0.55, "mid": 0.95, "final": 0.8, "per_final": [1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0], "first_success": 0, "n_sel": 104, "retrieved": 42, "matches_shipped": false, "secs": 245}

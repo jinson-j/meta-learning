@@ -1,0 +1,1 @@
+{"arm": "MAIN", "task": "box-close-v3", "seed": 1, "sel_eval": 0.45, "mid": 0.55, "final": 0.95, "per_final": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0], "first_success": 17, "n_sel": 104, "retrieved": 17, "matches_shipped": false, "secs": 397}

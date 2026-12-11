@@ -1,0 +1,1 @@
+{"arm": "MAIN", "task": "hand-insert-v3", "seed": 3, "sel_eval": 0.05, "mid": 0.55, "final": 0.65, "per_final": [1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 0.0, 1.0], "first_success": 7, "n_sel": 104, "retrieved": 7, "matches_shipped": false, "secs": 286}

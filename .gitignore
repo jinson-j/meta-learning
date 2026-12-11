@@ -1,7 +1,13 @@
-# Python environment and caches
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-# Original upload snapshot (duplicate of meta-steer/)
 meta-learning.zip
+videos/
+runs/
+results/_*/
+*.key
+.env
+src/kitchen/assets/objects
+src/kitchen/assets/scene
+src/kitchen/assets/textures

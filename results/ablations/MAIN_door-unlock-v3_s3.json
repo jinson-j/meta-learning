@@ -1,0 +1,1 @@
+{"arm": "MAIN", "task": "door-unlock-v3", "seed": 3, "sel_eval": 0.6, "mid": 0.7, "final": 0.8, "per_final": [1.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 1.0], "first_success": 31, "n_sel": 104, "retrieved": 44, "matches_shipped": false, "secs": 230}
