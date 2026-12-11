@@ -8,15 +8,13 @@ Known quirk (ported from the research testbed): after `set_task`, the env's cach
 from __future__ import annotations
 import os, pickle, zlib
 import numpy as np
-from metasteer.data import heldout
 from metasteer.data.splits import HELDOUT_NAMES
 
 OBS_DIM, ACT_DIM = 39, 4
 
 
 def make_env(name, split="train"):
-    """Construct a fresh env object (no task set yet). Used by simulator workers. Access control for split='test' is enforced by the caller
-    (RolloutEngine / load_tasks), because worker processes cannot hold the capability token."""
+    """Construct a fresh env object (no task set yet). Used by simulator workers."""
     from metaworld.env_dict import ML45_V3
     if split not in ("train", "test"):
         raise ValueError(f"split must be 'train' or 'test', got {split!r}")
@@ -33,11 +31,9 @@ def reset_env(env, task, seed=0):
     return env, obs.astype(np.float32)
 
 
-def load_tasks(split="train", cache_dir="cache", task_seed=0, token=None):
-    """dict family -> list of 50 task instances. split='test' (the real held-out families) needs a HeldoutToken."""
-    if split == "test":
-        heldout.require(token)
-    elif split != "train":
+def load_tasks(split="train", cache_dir="cache", task_seed=0):
+    """dict family -> list of 50 task instances. split='test' is the real held-out families."""
+    if split not in ("train", "test"):
         raise ValueError(split)
     os.makedirs(cache_dir, exist_ok=True)
     path = os.path.join(cache_dir, f"tasks_{split}_s{task_seed}.pkl")

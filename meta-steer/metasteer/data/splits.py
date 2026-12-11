@@ -1,7 +1,6 @@
 """Family splits of Meta-World ML45.
 
-ML45 has 45 TRAIN families and 5 TEST ("held-out") families. The 5 held-out families are never part of any split here: they are reachable only
-through the declaration guard in data/heldout.py.
+ML45 has 45 TRAIN families and 5 TEST ("held-out") families. The 5 held-out families are never part of any split here.
 
 Within the 45 train families we derive three stem-grouped buckets (families with the same name stem, e.g. button-press / button-press-wall, always
 land in the same bucket so near-duplicates never straddle a boundary):

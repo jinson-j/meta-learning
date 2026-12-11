@@ -48,11 +48,8 @@ class SynthEngine:
     that, success iff q > thr. The initial observation encodes the family (so a gate can learn the family -> context map)."""
     def __init__(self, bank, partner, ledger=None, noise=0.02, seed=0, thr=-0.3):
         self.bank, self.partner, self.ledger, self.noise, self.thr = bank, partner, ledger, noise, thr
-        self.rng = np.random.default_rng(seed); self.calls = []; self.heldout_token = None
+        self.rng = np.random.default_rng(seed); self.calls = []
         self.fam_idx = {f: i for i, f in enumerate(FAMS)}
-
-    def authorize_heldout(self, token):
-        self.heldout_token = token
 
     def _obs0(self, family):
         o = np.zeros(39, np.float32); k = self.fam_idx.get(family, 0)

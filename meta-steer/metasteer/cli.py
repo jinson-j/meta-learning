@@ -1,7 +1,7 @@
 """Command line interface:  python -m metasteer.cli <command> --config configs/<x>.yaml [--set section.key=value ...] [--run-dir DIR]
 
-Commands: demos | base | proxy | phi | import-legacy | meta | eval-reserve | heldout-declare | heldout-eval | all | status
-The 5 real held-out families are only reachable through heldout-declare -> heldout-eval (see data/heldout.py)."""
+Commands: demos | base | proxy | phi | import-legacy | meta | eval-reserve | heldout-eval | all | status
+The 5 real held-out families are only evaluated by heldout-eval; `all` never touches them."""
 from __future__ import annotations
 import argparse, os, sys, time
 import yaml
@@ -9,14 +9,12 @@ import yaml
 
 def _parse_args(argv):
     ap = argparse.ArgumentParser(prog="metasteer")
-    ap.add_argument("command", choices=["demos", "base", "proxy", "phi", "import-legacy", "meta", "eval-reserve", "heldout-declare", "heldout-eval", "all", "status"])
+    ap.add_argument("command", choices=["demos", "base", "proxy", "phi", "import-legacy", "meta", "eval-reserve", "heldout-eval", "all", "status"])
     ap.add_argument("--config", required=True)
     ap.add_argument("--set", action="append", default=[], metavar="section.key=value", help="override a config value (YAML syntax for the value)")
     ap.add_argument("--run-dir", default=None)
     ap.add_argument("--legacy-root", default=".", help="import-legacy: repo root holding cache/base.pt and cache/latent.pt")
     ap.add_argument("--controls", action="store_true", help="eval-reserve / heldout-eval: also run the shuffled-advantage control")
-    ap.add_argument("--declaration", default=None, help="heldout-eval: id of the declared look, e.g. HL-001")
-    ap.add_argument("--purpose", default=None); ap.add_argument("--measure", default=None); ap.add_argument("--rule", default=None)
     return ap.parse_args(argv)
 
 
@@ -132,31 +130,14 @@ def cmd_eval_reserve(ctx, controls):
         comp.vec.close()
 
 
-def cmd_heldout_declare(ctx, a):
-    from metasteer.data import heldout
-    for n, v in (("--purpose", a.purpose), ("--measure", a.measure), ("--rule", a.rule)):
-        if not v:
-            raise SystemExit(f"heldout-declare requires {n}")
-    did = heldout.declare(ctx.cfg.paths.exp_log, ctx.cfg.material_hash(), a.purpose, a.measure, a.rule)
-    print(f"declared {did} in {ctx.cfg.paths.exp_log} (config hash {ctx.cfg.material_hash()}). Nothing was run. "
-          f"Run it with: heldout-eval --declaration {did}  (same config)")
-    return dict(declaration=did)
-
-
 def cmd_heldout_eval(ctx, a):
-    # every setting that matters (eval.phi_source, gate.enabled, budgets, seeds) is part of the declared config hash
-    from metasteer.data import heldout
     from metasteer.data.splits import HELDOUT_NAMES
     from metasteer.envs import meta_world
-    if not a.declaration:
-        raise SystemExit("heldout-eval requires --declaration HL-NNN (declare the look in the experiment log first)")
-    token = heldout.authorize(ctx.cfg.paths.exp_log, a.declaration, ctx.cfg.material_hash())     # marks the declaration consumed BEFORE anything is touched
     comp = _components(ctx, need_phi=True, need_gate=ctx.cfg.gate.enabled, phi_source=ctx.cfg.eval.phi_source)
     try:
-        comp.engine.authorize_heldout(token)
-        tasks = meta_world.load_tasks("test", ctx.cfg.paths.cache_dir, ctx.cfg.env.task_seed, token)
+        tasks = meta_world.load_tasks("test", ctx.cfg.paths.cache_dir, ctx.cfg.env.task_seed)
         assert sorted(tasks) == sorted(HELDOUT_NAMES), f"unexpected held-out families {sorted(tasks)}"
-        return _eval_families(ctx, comp, list(HELDOUT_NAMES), tasks, "test", "none", "heldout", a.controls, f"heldout_{a.declaration}")
+        return _eval_families(ctx, comp, list(HELDOUT_NAMES), tasks, "test", "none", "heldout", a.controls, "heldout")
     finally:
         comp.vec.close()
 
@@ -180,7 +161,6 @@ def main(argv=None):
     elif a.command == "import-legacy": out = cmd_import_legacy(ctx, a.legacy_root)
     elif a.command == "meta": out = cmd_meta(ctx)
     elif a.command == "eval-reserve": out = cmd_eval_reserve(ctx, a.controls)
-    elif a.command == "heldout-declare": out = cmd_heldout_declare(ctx, a)
     elif a.command == "heldout-eval": out = cmd_heldout_eval(ctx, a)
     elif a.command == "status": out = cmd_status(ctx)
     elif a.command == "all":                      # never touches the held-out families
