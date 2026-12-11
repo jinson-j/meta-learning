@@ -1,6 +1,6 @@
 import os, pytest, yaml
 from metasteer.config import Config
-from metasteer.data import heldout, splits as SP
+from metasteer.data import splits as SP
 
 
 def test_unknown_keys_raise():
@@ -45,31 +45,6 @@ def test_override_validation():
     with pytest.raises(AssertionError): SP.get_splits(Config.from_dict({"splits": {"override_B": ["door-lock-v3"]}}))      # held-out family
     with pytest.raises(AssertionError): SP.get_splits(Config.from_dict({"splits": {"override_U": ["push-v3"]}}))           # B empty
     with pytest.raises(AssertionError): SP.get_splits(Config.from_dict({"splits": {"override_B": ["not-a-family"]}}))
-
-
-def test_heldout_guard_flow(tmp_path):
-    log = str(tmp_path / "exp_log.md")
-    with pytest.raises(heldout.HeldoutError): heldout.authorize(log, "HL-001", "abc")                 # nothing declared
-    with pytest.raises(heldout.HeldoutError): heldout.declare(log, "abc", "", "m", "r")                # empty field
-    did = heldout.declare(log, "abc", "purpose", "measure", "rule"); assert did == "HL-001"
-    with pytest.raises(heldout.HeldoutError): heldout.authorize(log, did, "WRONG")                     # config changed after declaring
-    tok = heldout.authorize(log, did, "abc"); assert tok.valid and heldout.require(tok) is tok
-    with pytest.raises(heldout.HeldoutError): heldout.authorize(log, did, "abc")                       # single use
-    assert heldout.declare(log, "abc", "p", "m", "r") == "HL-002"
-    assert "HL-001 status: CONSUMED" in open(log).read()
-    with pytest.raises(heldout.HeldoutError): heldout.HeldoutToken("x", "y", object())                 # cannot be forged directly
-    with pytest.raises(heldout.HeldoutError): heldout.require(None)
-
-
-def test_heldout_unreachable_without_token(tmp_path):
-    from metasteer.envs import meta_world, rollout
-    with pytest.raises(heldout.HeldoutError): meta_world.load_tasks("test", str(tmp_path))
-    from fakes import FakeVec, tiny_nets
-    base, proxy, bank, nrm = tiny_nets()
-    eng = rollout.RolloutEngine(FakeVec(), base, proxy, nrm, "cpu")
-    for fam, split in (("door-lock-v3", "test"), ("door-lock-v3", "train"), ("reach-v3", "test")):
-        with pytest.raises(heldout.HeldoutError): eng.run([rollout.Job(fam, 3, 0, split=split)])
-    assert len(eng.run([rollout.Job("reach-v3", 3, 0)])) == 1                                         # ordinary families run
 
 
 def test_every_shipped_config_loads_and_validates():

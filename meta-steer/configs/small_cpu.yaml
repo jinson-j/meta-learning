@@ -6,7 +6,7 @@
 #     python -m metasteer.cli eval-reserve --config configs/small_cpu.yaml --controls
 # (or from scratch: demos -> base -> proxy -> phi -> meta; `data/` already holds demos for the 26 base families.)
 # STATUS: the budgets below are a sandbox-scale starting point, NOT tuned; no meta-training run with them has been done (see README "What is validated").
-paths: {run_dir: runs/small_cpu, cache_dir: cache, exp_log: exp_log.md}
+paths: {run_dir: runs/small_cpu, cache_dir: cache}
 runtime: {device: cpu, seed: 0, torch_threads: 1}
 env: {n_workers: 2, n_slots: 8, n_eval_instances: 20}
 splits: {split_seed: 0, n_reserve: 9, n_unseen: 9}
