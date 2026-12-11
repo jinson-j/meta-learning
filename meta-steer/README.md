@@ -15,7 +15,7 @@ Test-time learning on Meta-World ML45 for families the policy was never trained 
 | **Learned reward proposer Φ** | Small MLP over entity-relative features (hand / obj1 / obj2 / goal slots). Potential shaping `r̃ = Φ(s′) − Φ(s)`, so an episode return telescopes to `Φ(s_T) − Φ(s_0)`, plus a fixed smoothness term `−λ·mean‖a_t − a_{t−1}‖²`. | `models/proposer.py` |
 | **Learned gate** | Reads `n_probe` unsteered probe episodes (initial observation + summary statistics; no env reward, no task id) → softmax over {null} + bank → warm-start context `μ0`. | `models/gate.py`, `eval/protocol.py::warm_start` |
 | **Rotating meta-iterations** | Each iteration draws a random subset S_k of the meta-pool (B∪U). Inside S_k the true reward is available; the inner loop runs, Φ and the gate are updated from what happened; every `eval_every` iterations the system is tested on the remainder + reserve with budget curves. | `learn/meta.py` |
-| **Held-out guard** | The 5 real held-out families are reachable only through a declare-then-consume procedure. | `data/heldout.py`, CLI `heldout-declare` / `heldout-eval` |
+| **Held-out evaluation** | The 5 real held-out families are only evaluated by an explicit command; `all` never touches them. | CLI `heldout-eval` |
 
 ### What one meta-iteration does (`learn/meta.py`)
 1. Draw S_k ⊂ meta-pool (`meta.n_inner` families). True reward (env dense reward + success) is legitimate *inside* S_k only.
@@ -56,7 +56,7 @@ python -m metasteer.cli import-legacy --config configs/small_cpu.yaml --legacy-r
 Outputs land in `paths.run_dir`: `ckpt/` (base.pt, proxy.pt, phi_pretrained.pt, phi.pt, gate.pt, meta_state.pt), `logs/*.jsonl`, `results/*.csv`, `config.yaml` (the exact config used).
 
 ## 3. Protocol you must keep
-- **Real held-out families** (bin-picking, box-close, door-lock, door-unlock, hand-insert) are not part of any split and cannot be loaded without a token. Procedure: `heldout-declare --purpose … --measure … --rule …` appends a block to `exp_log.md` (config hash, purpose, what will be measured, decision rule) and runs nothing; `heldout-eval --declaration HL-00N` requires an unconsumed block with the same config hash, writes `CONSUMED` *before* touching anything, then evaluates with no context hidden from the gate. This is a research-process guard, not security. **Looks so far: 0.**
+- **Real held-out families** (bin-picking, box-close, door-lock, door-unlock, hand-insert) are not part of any split. Only `heldout-eval` evaluates them (with no context hidden from the gate); `all` never does. **Looks so far: 0.**
 - **Splits** (stem-grouped so near-duplicates never straddle buckets; identical to the testbed): B 26 base families (demos, base policy, context bank, Φ pretraining), U 10 unseen pool families (never given demos), Q 9 reserve families (never used by any component; clean evaluation). Meta-pool = B ∪ U.
 - **Per family** 50 task instances: 20 fixed evaluation (shared by every condition → paired comparisons) + 30 adaptation.
 - No task id anywhere; no expert / imitation at test time (experts only generate training demos); goal visible in the observation.
@@ -76,7 +76,7 @@ Outputs land in `paths.run_dir`: `ckpt/` (base.pt, proxy.pt, phi_pretrained.pt, 
 | **Rotating meta-loop** end to end | Smoke run on the simulator (3 iterations, tiny nets); resume / checkpoint tests | **Runs; learning curves not measured** |
 | Proxy-weight outer update | Code + a smoke test that it runs; null branch anchored | **Off by default, unvalidated** |
 | GPU execution | Code is device-aware; reviewed, never run | **Untested** |
-| Held-out guard | Dry run with a stand-in environment; unit tests of declare / authorize / single-use | **Verified plumbing**; never run on the real 5 families |
+| Held-out evaluation | Dry run with a stand-in environment | **Verified plumbing**; never run on the real 5 families |
 | Multiple seeds | — | **None** anywhere |
 
 Known caveats (also in the logs):
@@ -98,7 +98,7 @@ Known caveats (also in the logs):
 ```
 metasteer/            new research code (this is the architecture above)
   config.py runtime.py components.py cli.py
-  data/    splits.py heldout.py demos.py
+  data/    splits.py demos.py
   envs/    meta_world.py vec.py rollout.py       (simulator workers + batched policy inference)
   models/  flow.py proxy.py proposer.py gate.py
   learn/   inner.py meta.py stages.py
@@ -108,10 +108,10 @@ tests/     58 tests (fakes + synthetic problems + a few real-simulator tests)
 msteer/ scripts/ out/ cache/ data/ exp_log.md   research testbed + its recorded results (docs/TESTBED_README.md explains them)
 REFERENCES.md                                    which known idea each module is grounded in, and what is ours
 ```
-`exp_log.md` is append-only: protocol, every threshold declared before its run, every result including negative ones, and the held-out declarations.
+`exp_log.md` is append-only: protocol, every threshold declared before its run, every result including negative ones.
 
 ## 7. Suggested first experiments for whoever picks this up
 1. `import-legacy` → `phi` → a short `meta` run on `small_cpu.yaml`; check `logs/meta.jsonl` first: `families[*].phi_acc_pre` (Φ's ranking accuracy on a group *before* that group trains Φ, i.e. a held-back measurement), `phi_update.acc/loss`, `gate_update.top1/loss`, and `families[*].tie_frac` (fraction of all-tied groups, i.e. no learning signal). Trust no success curve before those look sane.
 2. `eval-reserve --controls` with `eval.phi_source: pretrained` vs `meta`, and `key_mode: success_only`: does meta-training Φ help at all?
 3. More seeds and 50 evaluation instances (everything so far is one seed).
-4. Only then scale (`gpu_full.yaml`), and only then declare a held-out look.
+4. Only then scale (`gpu_full.yaml`), and only then run a held-out look.

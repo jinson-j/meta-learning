@@ -1,7 +1,7 @@
 """Typed configuration. Every knob lives here; unknown keys raise (a typo in a YAML file must never be silently ignored).
 
 Config sections are flat dataclasses; `Config.from_dict` / `Config.load` build them from nested dicts / YAML.
-`material_hash` identifies the experiment-defining settings (it ignores paths, device and parallelism) and is what the held-out declaration binds to."""
+`material_hash` identifies the experiment-defining settings (it ignores paths, device and parallelism)."""
 from __future__ import annotations
 import dataclasses, hashlib, json, os
 from dataclasses import dataclass, field, asdict
@@ -13,7 +13,6 @@ import yaml
 class PathsCfg:
     run_dir: str = "runs/default"          # everything this run writes (ckpt/, logs/, demos/ unless demos.dir is set)
     cache_dir: str = "cache"               # task-instance cache (shared across runs)
-    exp_log: str = "exp_log.md"            # append-only experiment log (held-out declarations live here)
 
 
 @dataclass

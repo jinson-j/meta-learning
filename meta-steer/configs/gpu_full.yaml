@@ -5,7 +5,7 @@
 # starting point to be tuned on the target machine: set env.n_workers to ~the number of physical cores and env.n_slots to a multiple of it.
 # Network sizes are the ones the testbed validated (base 512x3, proxy 256x3): in the testbed a larger proxy (512) adapted LESS because it read the
 # family from the observation and ignored the context, so scaling the proxy up is an experiment, not a default.
-paths: {run_dir: runs/gpu_full, cache_dir: cache, exp_log: exp_log.md}
+paths: {run_dir: runs/gpu_full, cache_dir: cache}
 runtime: {device: cuda, seed: 0, torch_threads: 4}
 env: {n_workers: 32, n_slots: 128, n_eval_instances: 20}
 splits: {split_seed: 0, n_reserve: 9, n_unseen: 9}

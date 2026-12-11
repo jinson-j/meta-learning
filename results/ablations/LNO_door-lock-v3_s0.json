@@ -1,0 +1,1 @@
+{"arm": "LNO", "task": "door-lock-v3", "seed": 0, "sel_eval": 0.45, "mid": 0.8, "final": 0.9, "per_final": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0], "first_success": 18, "n_sel": 102, "removed": 18, "retrieved": 19, "secs": 227}

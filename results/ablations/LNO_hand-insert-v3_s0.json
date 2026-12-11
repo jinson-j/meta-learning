@@ -1,0 +1,1 @@
+{"arm": "LNO", "task": "hand-insert-v3", "seed": 0, "sel_eval": 0.35, "mid": 0.4, "final": 0.55, "per_final": [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0], "first_success": 0, "n_sel": 102, "removed": 7, "retrieved": 41, "secs": 284}

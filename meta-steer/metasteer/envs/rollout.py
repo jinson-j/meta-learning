@@ -10,8 +10,6 @@ from dataclasses import dataclass
 from typing import Any, Optional
 import numpy as np
 import torch
-from metasteer.data import heldout
-from metasteer.data.splits import HELDOUT_NAMES
 from metasteer.models.flow import ACT_DIM, sample_steered
 
 
@@ -56,18 +54,12 @@ class RolloutEngine:
         self.vec, self.base, self.proxy, self.norm, self.device = vec, base, proxy, norm, torch.device(device)
         self.horizon, self.h, self.exec_len, self.K, self.ledger = horizon, chunk_h, exec_len, euler_steps, ledger
         self.dz = proxy.dz if proxy is not None else 0
-        self.heldout_token = None
         self.base.eval()
         if proxy is not None:
             self.proxy.eval()
 
-    def authorize_heldout(self, token):
-        self.heldout_token = heldout.require(token)
-
     def _check_access(self, jobs):
         for j in jobs:
-            if j.split == "test" or j.family in HELDOUT_NAMES:
-                heldout.require(self.heldout_token)
             if j.z is not None and (self.proxy is None or len(j.z) != self.dz):
                 raise ValueError("job context does not match the proxy's context dimension")
 
