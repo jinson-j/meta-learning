@@ -1,0 +1,1 @@
+{"arm": "RAND", "task": "door-unlock-v3", "seed": 0, "final": 0.6, "per_final": [0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0], "adaptation_successes": 229, "n_sel": 520, "secs": 229}

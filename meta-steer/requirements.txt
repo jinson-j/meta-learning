@@ -1,12 +1,11 @@
 # versions this repo was developed and tested with (CPU only)
-python==3.13
-numpy==1.26.4
+numpy==2.5.3
 torch==2.15.0
 metaworld==3.1.1
 mujoco==3.3.0
 gymnasium==1.4.0
 pandas==3.0.5
-scipy==1.17.1
+scipy==1.18.1
 scikit-learn==1.9.1
 matplotlib==3.11.2
 pyyaml==6.0.3                  # configs

@@ -1,0 +1,1 @@
+{"arm": "LNO", "task": "box-close-v3", "seed": 0, "sel_eval": 0.45, "mid": 0.85, "final": 0.95, "per_final": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0], "first_success": 17, "n_sel": 102, "removed": 37, "retrieved": 17, "secs": 242}
