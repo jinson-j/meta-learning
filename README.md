@@ -1,6 +1,6 @@
 # MetaSteer
 
-Test-time adaptation of a frozen goal-conditioned flow-matching policy on Meta-World. At test time a 17-number steering vector is chosen using only the binary success flag and a fixed budget of 520 episodes. No task id, no expert, no reward other than success.
+Test-time adaptation of a frozen goal-conditioned flow-matching policy on Meta-World. At test time a 17-number steering vector is chosen using only the binary success flag and a fixed budget of 520 episodes.
 
 
 ## Quick start
