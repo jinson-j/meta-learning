@@ -3,6 +3,18 @@
 import os, shutil
 
 
+def copy_into_place(src, dst):
+    tmp = f"{dst}.tmp-{os.getpid()}"
+    try:
+        shutil.copytree(src, tmp)
+        os.rename(tmp, dst)
+    except OSError:
+        if not os.path.isdir(dst):
+            raise
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def ensure(here):
     import metaworld
 
@@ -16,4 +28,4 @@ def ensure(here):
         try:
             os.symlink(os.path.join(src, n), dst, target_is_directory=True)
         except OSError:
-            shutil.copytree(os.path.join(src, n), dst)
+            copy_into_place(os.path.join(src, n), dst)
